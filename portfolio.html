@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio profesional - Showcase karya dan keahlian saya">
+    <title>Portofolio Saya</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- bagian paling atas -->
+    <header
+        style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); padding: 2rem 0; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); position: sticky; top: 0; z-index: 100; animation: fadeInUp 0.8s ease;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 2rem; text-align: center;">
+            <h1
+                style="font-size: 2.5rem; font-weight: 700; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">
+                Nama Anda</h1>
+            <p style="font-size: 1.2rem; color: #666; font-weight: 300;">Web Developer & Designer</p>
+        </div>
+    </header>
+
+    <!-- bagian hero -->
+    <section style="padding: 4rem 2rem; text-align: center; animation: fadeInUp 1s ease;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div
+                style="width: 150px; height: 150px; border-radius: 50%; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); margin: 0 auto 2rem; box-shadow: 0 10px 40px rgba(102, 126, 234, 0.4); animation: float 3s ease-in-out infinite;">
+            </div>
+            <h2 style="font-size: 2rem; color: white; margin-bottom: 1rem; font-weight: 600;">Halo! Saya Seorang
+                Developer Kreatif</h2>
+            <p style="font-size: 1.1rem; color: rgba(255, 255, 255, 0.9); line-height: 1.8; font-weight: 300;">
+                Passionate about creating beautiful and functional web experiences. Saya fokus pada desain modern dan
+                performa optimal.</p>
+        </div>
+    </section>
+
+    <!-- bagian Tentang Saya -->
+    <section
+        style="padding: 4rem 2rem; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); animation: fadeInUp 1.2s ease;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #333; font-weight: 700;">
+                Tentang Saya</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- Deskripsi Utama -->
+                <div
+                    style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <p style="font-size: 1.1rem; color: #555; line-height: 1.9; text-align: center;">
+                        Saya adalah seorang web developer dengan pengalaman dalam membangun aplikasi web modern dan
+                        responsif.
+                        Saya selalu antusias untuk belajar teknologi baru dan menghadapi tantangan baru.
+                        Dengan fokus pada detail dan user experience, saya berusaha menciptakan solusi yang tidak hanya
+                        fungsional tetapi juga menarik secara visual.
+                    </p>
+                </div>
+
+                <!-- Informasi Pribadi -->
+                <div
+                    style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <h3
+                        style="font-size: 1.5rem; margin-bottom: 1.5rem; color: #333; font-weight: 600; text-align: center;">
+                        Informasi Pribadi</h3>
+                    <ul style="padding: 0;">
+                        <li style="padding: 0.8rem 0; border-bottom: 1px solid #eee;">
+                            <strong style="color: #667eea;">Nama:</strong> 
+                            <span style="color: #555;">Nama Anda</span>
+                        </li>
+                        <li style="padding: 0.8rem 0; border-bottom: 1px solid #eee;">
+                            <strong style="color: #667eea;">Umur:</strong>
+                             <span style="color: #555;">25 tahun</span>
+                        </li>
+                        <li style="padding: 0.8rem 0; border-bottom: 1px solid #eee;">
+                            <strong style="color: #667eea;">Pendidikan:</strong>
+                             <span style="color: #555;">Sarjana Teknik Informatika</span>
+                        </li>
+                        <li style="padding: 0.8rem 0;">
+                            <strong style="color: #667eea;">Pekerjaan:</strong>
+                             <span style="color: #555;">Web Developer</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Informasi Kontak -->
+                <div
+                    style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <h3
+                        style="font-size: 1.5rem; margin-bottom: 1.5rem; color: #333; font-weight: 600; text-align: center;">
+                        Informasi Kontak</h3>
+                    <ul style="padding: 0;">
+                        <li style="padding: 0.8rem 0; ">
+                           Email: contoh@gmail.com
+                        </li>
+                        <li style="padding: 0.8rem 0; ">
+                            Telepon: 08123456789
+                        </li>
+                        <li style="padding: 0.8rem 0;">
+                            Alamat: Jl. Contoh No. 123, Jakarta
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- bagian Keahlian -->
+    <section style="padding: 4rem 2rem; animation: fadeInUp 1.4s ease;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: white; font-weight: 700;">
+                Keahlian</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                <!-- Skill Card 1 -->
+                <div style="background: rgba(255, 255, 255, 0.95); padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;"
+                    onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 15px 40px rgba(0, 0, 0, 0.2)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0, 0, 0, 0.1)'">
+                    <div
+                        style="width: 60px; height: 60px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);">
+                        <span style="font-size: 2rem;">💻</span>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333; font-weight: 600;">Frontend
+                        Development</h3>
+                    <p style="color: #666; line-height: 1.7;">HTML5, CSS3, JavaScript, React, Vue.js</p>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div style="background: rgba(255, 255, 255, 0.95); padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;"
+                    onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 15px 40px rgba(0, 0, 0, 0.2)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0, 0, 0, 0.1)'">
+                    <div
+                        style="width: 60px; height: 60px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);">
+                        <span style="font-size: 2rem;">⚙️</span>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333; font-weight: 600;">Backend
+                        Development</h3>
+                    <p style="color: #666; line-height: 1.7;">Node.js, Python, PHP, Database Management</p>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div style="background: rgba(255, 255, 255, 0.95); padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;"
+                    onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 15px 40px rgba(0, 0, 0, 0.2)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0, 0, 0, 0.1)'">
+                    <div
+                        style="width: 60px; height: 60px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);">
+                        <span style="font-size: 2rem;">🎨</span>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333; font-weight: 600;">UI/UX Design</h3>
+                    <p style="color: #666; line-height: 1.7;">Figma, Adobe XD, Responsive Design, Prototyping</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- bagian proyek terbaru-->
+    <section
+        style="padding: 4rem 2rem; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); animation: fadeInUp 1.6s ease;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #333; font-weight: 700;">
+                Proyek Terbaru</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- Project Card 1 -->
+                <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;"
+                    onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 15px 40px rgba(0, 0, 0, 0.2)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0, 0, 0, 0.1)'">
+                    <div
+                        style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 4rem;">🚀</span>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333; font-weight: 600;">E-Commerce
+                            Platform</h3>
+                        <p style="color: #666; line-height: 1.7; margin-bottom: 1.5rem;">Platform e-commerce modern
+                            dengan fitur lengkap dan user-friendly interface.</p>
+                        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                            <span
+                                style="background: #e0e7ff; color: #667eea; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">React</span>
+                            <span
+                                style="background: #e0e7ff; color: #667eea; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">Node.js</span>
+                            <span
+                                style="background: #e0e7ff; color: #667eea; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;"
+                    onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 15px 40px rgba(0, 0, 0, 0.2)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0, 0, 0, 0.1)'">
+                    <div
+                        style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 4rem;">📱</span>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333; font-weight: 600;">Mobile App
+                            Design</h3>
+                        <p style="color: #666; line-height: 1.7; margin-bottom: 1.5rem;">Desain aplikasi mobile yang
+                            intuitif dengan fokus pada user experience.</p>
+                        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                            <span
+                                style="background: #ffe0f0; color: #f5576c; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">Figma</span>
+                            <span
+                                style="background: #ffe0f0; color: #f5576c; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">UI/UX</span>
+                            <span
+                                style="background: #ffe0f0; color: #f5576c; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;"
+                    onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 15px 40px rgba(0, 0, 0, 0.2)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0, 0, 0, 0.1)'">
+                    <div
+                        style="height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 4rem;">💼</span>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333; font-weight: 600;">Dashboard
+                            Analytics</h3>
+                        <p style="color: #666; line-height: 1.7; margin-bottom: 1.5rem;">Dashboard analytics dengan
+                            visualisasi data yang menarik dan informatif.</p>
+                        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                            <span
+                                style="background: #e0f7ff; color: #00a8cc; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">Vue.js</span>
+                            <span
+                                style="background: #e0f7ff; color: #00a8cc; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">Chart.js</span>
+                            <span
+                                style="background: #e0f7ff; color: #00a8cc; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 500;">API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+        style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); padding: 2rem; text-align: center; margin-top: 2rem;">
+        <p style="color: rgba(255, 255, 255, 0.9); font-size: 0.95rem;">© 2024 Portofolio Saya. Dibuat dengan ❤️</p>
+    </footer>
+</body>
+
+</html>
